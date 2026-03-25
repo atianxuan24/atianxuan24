@@ -1,5 +1,14 @@
 ## Hi there 👋
 
+Assistant Attending faculty member at Memorial Sloan Kettering. My research area is large-scale optimization and radiation treatment planning. @cvxgrp
+
+
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=rust,py,git,js,bash&scale=1.0&theme=dark" />
+  </a>
+</p>
+
 <!--
 **atianxuan24/atianxuan24** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
